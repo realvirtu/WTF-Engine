@@ -4,7 +4,7 @@
       "name": "flixel",
       "type": "git",
       "dir": null,
-      "ref": "15eff1c71750ba97d5f77f46dbc2c5873bd56810",
+      "ref": "54476b55dd34b56ea03f023385111fda253f986f",
       "url": "https://github.com/FunkinCrew/flixel"
     },
     {
@@ -18,14 +18,14 @@
       "name": "funkin.vis",
       "type": "git",
       "dir": null,
-      "ref": "b6717304eb154f7b1201ca56b789c01b6a43439f",
+      "ref": "a1baf62a0f846c6100ce9174f267dbe4c1e9de85",
       "url": "https://github.com/FunkinCrew/funkVis"
     },
     {
       "name": "hxcpp",
       "type": "git",
       "dir": null,
-      "ref": "8be3d0fbc0303d85448bf7e7519489f0566125e2",
+      "ref": "0a1a442fd058e5dc48c726904d3e473f4082039d",
       "url": "https://github.com/FunkinCrew/hxcpp"
     },
     {
@@ -68,21 +68,21 @@
       "name": "lime",
       "type": "git",
       "dir": null,
-      "ref": "a44a5823610825e525d232aa2f832e2b62a86fe6",
+      "ref": "a8bd4cc394c6dd95176bd8cd6a59e69d4b2f6014",
       "url": "https://github.com/FunkinCrew/lime"
     },
     {
       "name": "openfl",
       "type": "git",
       "dir": null,
-      "ref": "9bbda2ab65d14e42491c26b58ba9e3362f19b9eb",
+      "ref": "a76126e2881d464af70ceb76441ce754a8e1eabe",
       "url": "https://github.com/FunkinCrew/openfl"
     },
     {
       "name": "polymod",
       "type": "git",
       "dir": null,
-      "ref": "22d8aa49abe95755ec481535d29ba8c465176ef1",
+      "ref": "276f0a13340706ee74e90b481d48717cd2a799fb",
       "url": "https://github.com/FunkinCrew/polymod"
     },
     {
