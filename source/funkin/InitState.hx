@@ -2,6 +2,7 @@ package funkin;
 
 import flixel.FlxObject;
 import flixel.FlxState;
+import funkin.assets.FunkinCache;
 import funkin.data.character.CharacterRegistry;
 import funkin.data.dialogue.ConversationRegistry;
 import funkin.data.dialogue.DialogueBoxRegistry;
@@ -74,6 +75,8 @@ class InitState extends FlxState
 		#if FEATURE_SCREENSHOTS
 		ScreenshotPlugin.init();
 		#end
+
+		FunkinCache.cacheShaders();
 
 		// Instances
 		Conductor.instance = new Conductor();

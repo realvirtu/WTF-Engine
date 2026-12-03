@@ -4,14 +4,14 @@
       "name": "flixel",
       "type": "git",
       "dir": null,
-      "ref": "54476b55dd34b56ea03f023385111fda253f986f",
+      "ref": "063a513a14b21b3b12144c9ba5675f23b5ed0b43",
       "url": "https://github.com/FunkinCrew/flixel"
     },
     {
       "name": "flixel-addons",
       "type": "git",
       "dir": null,
-      "ref": "a4a4521d1d2d514ec929a9121cdceee02fd575e9",
+      "ref": "922bcc04bb8eac7dd69fc208877d94c8dc239dd2",
       "url": "https://github.com/FunkinCrew/flixel-addons"
     },
     {
@@ -68,14 +68,14 @@
       "name": "lime",
       "type": "git",
       "dir": null,
-      "ref": "a8bd4cc394c6dd95176bd8cd6a59e69d4b2f6014",
+      "ref": "607dc86ce0041a76f136258ffd4c665db55bf640",
       "url": "https://github.com/FunkinCrew/lime"
     },
     {
       "name": "openfl",
       "type": "git",
       "dir": null,
-      "ref": "a76126e2881d464af70ceb76441ce754a8e1eabe",
+      "ref": "3c6fd283cf9061b2af5f4b12f8f060871ad89d57",
       "url": "https://github.com/FunkinCrew/openfl"
     },
     {

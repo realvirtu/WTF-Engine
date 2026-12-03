@@ -14,6 +14,6 @@ class TextureSwap extends FunkinShader
 
 	public function load(id:String)
 	{
-		setBitmapData('texture', FlxG.assets.getBitmapData(Paths.image(id)));
+		setBitmapData('swapTexture', FlxG.assets.getBitmapData(Paths.image(id)));
 	}
 }

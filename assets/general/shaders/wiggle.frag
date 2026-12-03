@@ -15,5 +15,5 @@ void main()
     uv.y += floor(offset / height) * height;
     uv.y = floor(uv.y / height) * height;
 
-    gl_FragColor = texture2D(bitmap, uv);
+    gl_FragColor = flixel_texture2D(bitmap, uv);
 }
