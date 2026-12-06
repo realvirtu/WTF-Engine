@@ -13,9 +13,9 @@ class HSVShader extends FunkinShader
 	{
 		super('hsv');
 
-		hue = 1;
-		saturation = 1;
-		value = 1;
+		hue = 0;
+		saturation = 0;
+		value = 0;
 	}
 
 	@:noCompletion

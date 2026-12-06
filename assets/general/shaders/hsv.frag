@@ -28,7 +28,7 @@ void main() {
 
     if (color.a > 0.0)
     {
-        color.rgb = hsv2rgb(rgb2hsv(color.rgb) * vec3(hue, saturation, value));
+        color.rgb = hsv2rgb(rgb2hsv(color.rgb) + vec3(hue, saturation, value));
     }
 
     gl_FragColor = color;

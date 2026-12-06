@@ -149,6 +149,9 @@ class TitleState extends FunkinState
 		camera.flash();
 
 		FunkinSound.playMusic('ui/title/secret');
+		FunkinSound.playOnce('general/sounds/confirm');
+
+		FunkinSound.music.fadeIn();
 	}
 
 	function cheatPress(direction:Int)
