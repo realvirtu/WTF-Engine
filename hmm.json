@@ -68,14 +68,14 @@
       "name": "lime",
       "type": "git",
       "dir": null,
-      "ref": "f3e726f9d5c8b63e387ff2a326c323ea4baf6605",
+      "ref": "39d9fd9e1b1e4459f9f2fcd1cc45bb5a5a09d86d",
       "url": "https://github.com/FunkinCrew/lime"
     },
     {
       "name": "openfl",
       "type": "git",
       "dir": null,
-      "ref": "2f9a5947dd0eeb2a7d7e9b96d235dacde4d26705",
+      "ref": "bd67a73b19647c59c9f090dba7fe31814cc6307d",
       "url": "https://github.com/FunkinCrew/openfl"
     },
     {
