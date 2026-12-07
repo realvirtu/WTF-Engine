@@ -138,11 +138,11 @@ class FunkinState extends FlxTransitionableState
 	{
 		super.destroy();
 
-		conductor.stepHit.remove(stepHit);
-		conductor.beatHit.remove(beatHit);
+		conductor.stepHit.removeAll();
+		conductor.beatHit.removeAll();
 
-		controls.directionDown.remove(directionDown);
-		controls.directionUp.remove(directionUp);
+		controls.directionDown.removeAll();
+		controls.directionUp.removeAll();
 	}
 
 	@:noCompletion
