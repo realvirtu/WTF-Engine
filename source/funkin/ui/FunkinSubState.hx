@@ -42,7 +42,6 @@ class FunkinSubState extends FlxSubState
 		if (camera != null && camera != FlxG.camera)
 			FlxG.cameras.remove(camera);
 
-		// Removes conductor callbacks
 		conductor.stepHit.remove(stepHit);
 		conductor.beatHit.remove(beatHit);
 
