@@ -74,7 +74,7 @@ class StickerPlugin extends FlxBasic
 
 			sprite.addChild(sticker);
 
-			x += sticker.width / 2 * 0.925;
+			x += sticker.width / 2 * 0.935;
 
 			if (x >= FlxG.width && y < FlxG.height)
 			{
@@ -104,7 +104,7 @@ class StickerPlugin extends FlxBasic
 						final width:Float = sticker.width;
 						final height:Float = sticker.height;
 
-						sticker.scaleX = sticker.scaleY *= 0.925;
+						sticker.scaleX = sticker.scaleY *= 0.935;
 
 						sticker.x += (width - sticker.width) / 2;
 						sticker.y += (height - sticker.height) / 2;

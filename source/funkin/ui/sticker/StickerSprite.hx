@@ -17,7 +17,7 @@ class StickerSprite extends Bitmap
 		this.pack = pack;
 		this.id = id;
 
-		scaleX = scaleY = Constants.ZOOM * 3;
+		scaleX = scaleY = Constants.ZOOM * 2.85;
 		rotation = FlxG.random.float(-10, 10);
 
 		visible = false;
