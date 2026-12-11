@@ -771,10 +771,10 @@ class PlayState extends FunkinState
 		if (FlxG.keys.justPressed.ONE)
 			endSong();
 
-		// Pressing [ or ] time travels
-		if (FlxG.keys.justPressed.LBRACKET || FlxG.keys.justPressed.RBRACKET)
+		// Pressing page up or page down advances time
+		if (FlxG.keys.justPressed.PAGEUP || FlxG.keys.justPressed.PAGEDOWN)
 		{
-			final add:Float = Constants.MS_PER_SEC * 5 * (FlxG.keys.justPressed.LBRACKET ? -1 : 1);
+			final add:Float = Constants.MS_PER_SEC * 5 * (FlxG.keys.justPressed.PAGEUP ? 1 : -1);
 
 			FunkinSound.music.time = (FunkinSound.music.time + add).clamp(0, FunkinSound.music.length);
 
