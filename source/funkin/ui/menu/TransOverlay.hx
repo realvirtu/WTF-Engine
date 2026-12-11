@@ -2,7 +2,6 @@ package funkin.ui.menu;
 
 #if FEATURE_TRANS_SECRET
 import openfl.display.Bitmap;
-import openfl.geom.Rectangle;
 
 /**
  * An overlay that displays the transgender flag. Why? Because why the hell not.
@@ -13,7 +12,6 @@ class TransOverlay extends Bitmap
 	{
 		super(FlxG.assets.getBitmapData(Paths.image('ui/menu/trans/flag')));
 
-		scrollRect = new Rectangle();
 		alpha = 0.5;
 
 		FlxG.signals.gameResized.add((_, _) -> onResize());
@@ -28,9 +26,6 @@ class TransOverlay extends Bitmap
 
 		scaleX = width;
 		scaleY = height / 10;
-
-		__scrollRect.width = width;
-		__scrollRect.height = height;
 	}
 }
 #end
