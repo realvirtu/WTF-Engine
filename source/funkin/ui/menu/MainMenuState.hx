@@ -17,13 +17,12 @@ import funkin.api.DiscordRPC;
 #end
 
 /**
- * The engine's main menu state.
- * This is the menu where the player can access the story and freeplay menu.
+ * The game's main menu state for accessing freeplay, the story menu, etc.
  */
 class MainMenuState extends FunkinState
 {
-	#if FEATURE_TRANS_SECRET
-	static var transOverlay:TransOverlay;
+	#if FEATURE_PRIDE_SECRET
+	static var prideOverlay:PrideOverlay;
 	#end
 
 	static var selectedItem:Int = 0;
@@ -39,10 +38,10 @@ class MainMenuState extends FunkinState
 
 		playMusic();
 
-		#if FEATURE_TRANS_SECRET
-		// 1/1000 chance of the game becoming trans
+		#if FEATURE_PRIDE_SECRET
+		// 1/1000 chance of the game becoming queer
 		if (FlxG.random.bool(0.1))
-			buildTransOverlay();
+			buildPrideOverlay();
 		#end
 
 		stateMachine = new StateMachine();
@@ -166,16 +165,16 @@ class MainMenuState extends FunkinState
 		FunkinSound.playOnce('general/sounds/cancel');
 	}
 
-	#if FEATURE_TRANS_SECRET
-	function buildTransOverlay()
+	#if FEATURE_PRIDE_SECRET
+	function buildPrideOverlay()
 	{
-		if (transOverlay != null)
+		if (prideOverlay != null)
 			return;
 
-		transOverlay = new TransOverlay();
+		prideOverlay = new PrideOverlay();
 
-		FlxG.addChildBelowMouse(transOverlay, 1);
-		FunkinSound.playOnce('ui/menu/trans/cheer');
+		FlxG.addChildBelowMouse(prideOverlay, 2);
+		FunkinSound.playOnce('ui/menu/pride/cheer');
 	}
 	#end
 
